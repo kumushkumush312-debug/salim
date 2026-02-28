@@ -1,1 +1,5 @@
-aiogram~=3.25.0
+aiogram>=3.4.1
+wikipedia>=1.4.0
+python-dotenv>=1.0.1
+mistralai>=0.4.2
+aiohttp>=3.9.0
